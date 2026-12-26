@@ -1,0 +1,13 @@
+# Fichiers produits par l'outil de contrôle du widget
+*.svg
+index.html
+preview.json
+start.js
+review.json
+kept/
+.new
+.rounds.json
+
+# Secrets
+.env
+.env.*

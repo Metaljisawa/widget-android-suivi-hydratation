@@ -1,0 +1,16 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "how much I drank today of 1.5 L (coffee included), am I late at work, a button for a 0.5 L bottle and one for a coffee",
+  "asked": "accent bleu nuit et vert sombre, pas intrusif",
+  "theme": null,
+  "manner": null,
+  "play": false,
+  "build": "water",
+  "ideas": [
+    {"name": "Trois gourdes", "body": "level, three bottle-wide bands in a row, one per 0.5 L", "move": "level", "holds": "each band fills with 0.5 L; a tick shows where the work day should be", "own": true, "ground": "#14264A, #1F3A5F, #2E6B4F, #A9DDBF, dark twin #0E1B36", "rows": "time soft, drink and volume bold", "fit": 5, "calm": false},
+    {"name": "Ligne de journee", "body": "count, a lane from 8:00 to 16:00", "move": "lane", "holds": "lane length shows liters, a mark shows the hour's pace", "own": true, "ground": "#14264A, #1F3A5F, #2E6B4F, #A9DDBF, dark twin #0E1B36", "rows": "time then drink", "fit": 4, "calm": false},
+    {"name": "Quinze carreaux", "body": "count, 15 tiles of 0.1 L", "move": "tiles", "holds": "each lit tile is 0.1 L, a coffee is one, a bottle five", "own": true, "ground": "#14264A, #1F3A5F, #2E6B4F, #A9DDBF, dark twin #0E1B36", "rows": "time then drink", "fit": 4, "calm": false},
+    {"name": "Chiffre calme", "body": "count, big number and one box", "move": "plate", "holds": "the box holds what is left and the pace", "own": true, "ground": "#14264A, #1F3A5F, #2E6B4F, #A9DDBF, dark twin #0E1B36", "rows": "time then drink", "fit": 4, "calm": true}
+  ]
+}
