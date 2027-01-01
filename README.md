@@ -6,8 +6,12 @@ Un widget pour l'écran d'accueil Android qui suit l'eau et le café bus dans la
 
 - **Objectif :** 1,5 L par jour, affiché en 15 carreaux de 0,1 L. Une rangée correspond à une gourde.
 - **Ajouts :** un bouton pour une gourde (0,5 L), un autre pour un café (0,1 L, compté dans le total), et une flèche pour annuler le dernier ajout.
-- **Rappel visuel :** les jours de travail, le widget attend une gourde de plus à 10:30, 13:00 et 15:30. En cas de retard, les carreaux manquants sont entourés d'ambre et le retard s'affiche en litres.
-- **Historique :** les grands formats montrent aussi la semaine en cours.
+- **Rappel visuel :** les jours de travail, le widget attend une gourde de plus à 10:30, 13:00 et 15:30. En cas de retard, les carreaux manquants sont cerclés de crème et le retard s'affiche en litres.
+- **Historique :** le grand format carré montre aussi la semaine en cours.
+
+## Apparence
+
+Verre brun avec un reflet en haut et un liseré clair, teinte pêche `#F0A077`. L'effet est peint : on ne voit pas le fond d'écran à travers le widget. Les couleurs sont dans la constante `K` de `widget.js`, le dégradé du verre dans `GLASS`.
 
 ## Réglages
 

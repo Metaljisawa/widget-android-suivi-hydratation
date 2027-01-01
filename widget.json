@@ -1,17 +1,25 @@
-{"harness": "2.0", "platform": "android", 
+{
+  "harness": "2.0",
+  "platform": "android",
   "name": "Hydratation",
-  "prompt": "Créer un widget Android pour mon pixel 9 sous Android 17 afin de me rappeler de boire de l'eau et traquer la quantité que j'ai bue. Le but est de le rappeler surtout quand je suis au travail, ce ne doit pas être intrusif. Je bois essentiellement du café et une gourde qui fait 0,5L. Avec un accent bleu nuit et vert sombre. Rappel visuel, lundi au vendredi 8h00 16h00, objectif 1,5 L (3 gourdes), cafés inclus dans le total.",
+  "prompt": "Créer un widget Android pour mon pixel 9 sous Android 17 afin de me rappeler de boire de l'eau et traquer la quantité que j'ai bue. Le but est de le rappeler surtout quand je suis au travail, ce ne doit pas être intrusif. Je bois essentiellement du café et une gourde qui fait 0,5L. Avec un accent bleu nuit et vert sombre. Rappel visuel, lundi au vendredi 8h00 16h00, objectif 1,5 L (3 gourdes), cafés inclus dans le total. Change: Retravaille les couleurs avec la teinte en #F0A077 et un aspect liquid glass pour arriver à ce rendu en pièce jointe (verre uni brun sans dunes, retard en crème lumineux).",
   "look": {
     "level": 3,
-    "style": "Quinze carreaux",
-    "move": "tiles",
     "idea": "How much I drank, am I late",
     "hero": "Liters drunk today over 15 tiles of 0.1 L, one row per bottle",
     "archetype": "tiles",
-    "palette": "midnight blue ground, dark green tiles, mint verdict, soft amber when late",
-    "type": "default, value 34 Bold, words 15 and 13"
+    "palette": "liquid glass: warm brown glass with a light rim, peach #F0A077 tiles, cream ink, cream rings when late",
+    "type": "default, value 34 Bold, words 15 and 13",
+    "style": "Verre peche",
+    "manner": true
   },
   "hosts": [],
   "connector": null,
-  "updates": [{"kind": "clock", "origin": "inferred", "every": 150}]
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 150
+    }
+  ]
 }

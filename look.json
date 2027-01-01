@@ -1,16 +1,56 @@
 {
   "level": 3,
   "use": "personal",
-  "core": "how much I drank today of 1.5 L (coffee included), am I late at work, a button for a 0.5 L bottle and one for a coffee",
-  "asked": "accent bleu nuit et vert sombre, pas intrusif",
+  "core": "how much I drank today of 1.5 L (coffee included), what is left, am I late at work, a button for a 0.5 L bottle and one for a coffee",
+  "asked": "teinte #F0A077, aspect liquid glass, rendu comme la maquette jointe, verre uni brun; pas intrusif",
   "theme": null,
-  "manner": null,
+  "manner": "liquid glass",
   "play": false,
   "build": "water",
   "ideas": [
-    {"name": "Trois gourdes", "body": "level, three bottle-wide bands in a row, one per 0.5 L", "move": "level", "holds": "each band fills with 0.5 L; a tick shows where the work day should be", "own": true, "ground": "#14264A, #1F3A5F, #2E6B4F, #A9DDBF, dark twin #0E1B36", "rows": "time soft, drink and volume bold", "fit": 5, "calm": false},
-    {"name": "Ligne de journee", "body": "count, a lane from 8:00 to 16:00", "move": "lane", "holds": "lane length shows liters, a mark shows the hour's pace", "own": true, "ground": "#14264A, #1F3A5F, #2E6B4F, #A9DDBF, dark twin #0E1B36", "rows": "time then drink", "fit": 4, "calm": false},
-    {"name": "Quinze carreaux", "body": "count, 15 tiles of 0.1 L", "move": "tiles", "holds": "each lit tile is 0.1 L, a coffee is one, a bottle five", "own": true, "ground": "#14264A, #1F3A5F, #2E6B4F, #A9DDBF, dark twin #0E1B36", "rows": "time then drink", "fit": 4, "calm": false},
-    {"name": "Chiffre calme", "body": "count, big number and one box", "move": "plate", "holds": "the box holds what is left and the pace", "own": true, "ground": "#14264A, #1F3A5F, #2E6B4F, #A9DDBF, dark twin #0E1B36", "rows": "time then drink", "fit": 4, "calm": true}
+    {
+      "name": "Verre peche",
+      "body": "tiles, 15 peach capsules in a glass pane",
+      "move": "tiles",
+      "holds": "each lit capsule is 0.1 L, a row is a bottle",
+      "own": true,
+      "ground": "#5A3526, #3A2018, #2A1712, #F0A077, #FFE9DC, dark twin #4A2A1E",
+      "rows": "words on the glass",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Trois niveaux",
+      "body": "level, three glass bands",
+      "move": "level",
+      "holds": "each band fills with 0.5 L",
+      "own": true,
+      "ground": "#5A3526, #3A2018, #2A1712, #F0A077, #FFE9DC, dark twin #4A2A1E",
+      "rows": "words on the glass",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Ligne de verre",
+      "body": "count, a glass lane",
+      "move": "lane",
+      "holds": "lane length shows liters",
+      "own": true,
+      "ground": "#5A3526, #3A2018, #2A1712, #F0A077, #FFE9DC, dark twin #4A2A1E",
+      "rows": "words on the glass",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Plaque calme",
+      "body": "count, big number in one glass box",
+      "move": "plate",
+      "holds": "the box holds what is left",
+      "own": true,
+      "ground": "#5A3526, #3A2018, #2A1712, #F0A077, #FFE9DC, dark twin #4A2A1E",
+      "rows": "words on the glass",
+      "fit": 3,
+      "calm": true
+    }
   ]
 }
